@@ -41,6 +41,10 @@
 - `/api/cardio-exercises/new`
   - Creates and returns a new cardio exercise.
 
+#### GET Search Cardio Exercises:
+ - `/api/cardio-exercises?search=<query>`
+  - Searches for cardio exercises based on the provided query parameter.
+
 ## Weight Exercises
 #### GET All Weight Exercises:
 - `/api/weight-exercises`
@@ -61,6 +65,10 @@
 #### POST Create New Weight Exercise:
 - `/api/weight-exercises/new`
   - Creates and returns a new weight exercise.
+
+#### GET Search Weight Exercises:
+ - `/api/weight-exercises?search=<query>`
+  - Searches for weight exercises based on the provided query parameter.
 
 ## Foods
 
@@ -83,3 +91,7 @@
 #### POST Create New Food:
 - `/api/foods/new`
   - Creates and returns a new food.
+
+#### GET Search Foods:
+ - `/api/foods?search=<query>`
+  - Searches for foods based on the provided query parameter.
