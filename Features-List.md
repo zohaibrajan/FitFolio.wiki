@@ -1,7 +1,3 @@
-### Personalized Profile:
-- Users can create personalized profiles.
-- Customize fitness goals, preferences, and settings for a tailored experience.
-- Track individual progress and achievements within their profile.
 
 ### Nutrition Tracking:
 - Easily log and monitor daily meals, snacks, and beverages.
