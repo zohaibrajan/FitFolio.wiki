@@ -4,7 +4,7 @@
 #### Add Food Items
 - Users will be able to input custom food items, with all micronutrients 
 
-#### Add Exercised
+#### Add Exercise
 - Users will be able to create custom exercises, depending on the exercise they will input the following:
   - Cardio Exercise:
     - Duration
