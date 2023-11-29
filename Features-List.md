@@ -7,11 +7,14 @@
 - Easily log and monitor daily meals, snacks, and beverages.
 - Receive real-time insights into calorie intake.
 - Access a comprehensive food database for quick and accurate logging.
+  - Future Implementation 
+    - Manual entry of custom food items
 
 ### Exercise Logging:
 - Seamlessly record various workouts, from cardio sessions to strength training.
 - Set and track personalized fitness goals, adapting to individual exercise preferences.
-- Manual entry or integration with fitness trackers for a flexible logging experience.
+  - Future Implementation 
+     - Manual entry or integration with fitness trackers for a flexible logging experience.
 
 ### Goal Setting and Tracking:
 - Define achievable health and fitness objectives based on individual aspirations.
