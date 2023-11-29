@@ -19,8 +19,48 @@
 - `/api/users/<int:userId>/foods`
   - Returns all foods logged by a given user.
 
-## Cardio Exercises
+#### GET User's Goals:
+- `/api/users/<int:userId>/goals`
+  - Returns current goal by a given user.
 
+## Goals
+#### GET All Goals
+- `/api/goals`
+  - Returns a list of all goals.
+
+#### GET Specific Goal:
+- `/api/goals/<int:goalId>`
+  - Returns information about a specific user.
+
+#### PUT Update Goals:
+- `/api/goals/<int:goalId>`
+  - Updates and returns the details of the given goal.
+
+#### DELETE Delete Goals:
+- `/api/goals/<int:goalId>`
+  - Deletes the goal by the given goalId.
+
+
+## Daily Summary 
+#### GET All Daily Summaries
+- `/api/daily-summaries`
+  - Returns a list of all daily summaries.
+
+#### GET Specific Daily Summary:
+- `/api/daily-summaries/<int:dailySummaryId>`
+  - Returns information about a specific user.
+
+#### PUT Update Daily Summary:
+- `/api/daily-summaries/<int:dailySummaryId>`
+  - Updates and returns the details of the given daily summary.
+
+#### DELETE Delete Daily Summary:
+- `/api/daily-summaries/<int:dailySummaryId>`
+  - Deletes the daily summary by the given dailySummaryId.
+
+
+# Future Implementation 
+## Cardio Exercises
 #### GET All Cardio Exercises:
 - `/api/cardio-exercises`
   - Returns a list of all cardio exercises.
@@ -35,7 +75,7 @@
 
 #### DELETE Cardio Exercise:
 - `/api/cardio-exercises/<int:cardioExerciseId>`
-  - Deletes the cardio exercise and returns its id.
+  - Deletes the cardio exercise by the given cardioExerciseId.
 
 #### POST Create New Cardio Exercise:
 - `/api/cardio-exercises/new`
@@ -60,7 +100,7 @@
 
 #### DELETE Weight Exercise:
 - `/api/weight-exercises/<int:weightExerciseId>`
-  - Deletes the weight exercise and returns its id.
+  - Deletes the weight exercise by the given weightExerciseId.
 
 #### POST Create New Weight Exercise:
 - `/api/weight-exercises/new`
@@ -86,7 +126,7 @@
 
 #### DELETE Food:
 - `/api/foods/<int:foodId>`
-  - Deletes the food and returns its id.
+  - Deletes the food by the given foodId.
 
 #### POST Create New Food:
 - `/api/foods/new`
