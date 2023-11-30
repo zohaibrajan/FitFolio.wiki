@@ -22,16 +22,35 @@
   - This ensures a swift and secure log-out process.
 
 ### Fitness Goals
-- As a fitness enthusiast, I aim to set and track personalized fitness goals within FitFolio.
-  - Define and monitor health and fitness objectives tailored to individual aspirations.
-  - Receive recommendations and progress tracking for continuous motivation.
+
+ - Creating a Goal:
+   - Log into FitFolio and navigate to the "Goals" section.
+Choose or create a fitness goal, set parameters, and seamlessly integrate it into the fitness dashboard.
+ - Updating a Goal:
+   - In FitFolio's "Goals" section, select the goal to modify.
+Adjust parameters, receive real-time feedback, confirm changes, and update the fitness dashboard accordingly.
+ - Deleting a Goal:
+   - Locate the goal in the "Goals" section and choose to delete.
+Confirm deletion, receive a notification, and ensure the fitness dashboard reflects the updated set of fitness goals.
 
 ### Nutrition Tracking
-- As a user mindful of my diet, I want effortless logging and monitoring of daily meals and snacks.
-  - Access to real-time insights on calorie intake is crucial.
-  - Utilize a comprehensive food database for efficient and accurate logging.
 
+ - Logging a Meal:
+   - Open FitFolio's nutrition tracker and select "Log Meal."
+   - Easily input details such as food items, portion sizes, and meal times for effortless monitoring of daily nutrition.
+ - Updating a Food Entry:
+   - Navigate to the nutrition tracker, find the food entry to modify.
+   - Edit details like quantity or meal description, ensuring real-time updates to the overall daily nutrition overview.
+ - Deleting a Food Entry:
+   - In the nutrition tracker, locate the food entry to remove.
+   - Confirm deletion to maintain accurate records, reflecting immediate adjustments in the daily nutrition log.
 ### Exercise Logging
-- As a fitness enthusiast, I seek uncomplicated logging of various workouts, including cardio and strength training.
-  - Set and track personalized fitness goals, adapting to individual exercise preferences.
-  - Choose between manual entry or integration with fitness trackers for a flexible logging experience.
+ - Logging an Exercise:
+   - Access FitFolio's exercise log and choose "Log Exercise."
+   - Effortlessly record details such as exercise type, duration, and intensity for comprehensive tracking of workout routines.
+ - Updating an Exercise Entry:
+   - Navigate to the exercise log, find the entry to modify.
+   - Edit exercise details like duration or intensity, ensuring real-time updates to the overall fitness tracking interface.
+ - Deleting an Exercise Entry:
+   - In the exercise log, locate the entry to delete.
+   - Confirm deletion to maintain accurate workout records, immediately reflecting adjustments in the overall fitness progress tracking.
