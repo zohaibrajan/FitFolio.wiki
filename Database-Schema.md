@@ -1,2 +1,2 @@
 
-![Screenshot 2023-11-29 at 2 27 31 PM](https://github.com/zohaibrajan/FitFolio/assets/109771898/4a258cec-97f7-4a3e-a9d0-fd8600ba55a1)
+![Screenshot 2023-11-29 at 9 31 02 PM](https://github.com/zohaibrajan/FitFolio/assets/109771898/bbb7edb6-04aa-4158-85cb-74a7b3546d9b)
