@@ -7,59 +7,75 @@
 - `/api/users/<int:userId>`
   - Returns information about a specific user.
 
-#### GET User's Cardio Exercises:
-- `/api/users/<int:userId>/cardio-exercises`
-  - Returns all cardio exercises logged by a given user.
+#### GET User's Cardio Logs:
+- `/api/users/cardio-logs/<string:date>`
+  - Returns all cardio logs logged by the current user on given date.
 
-#### GET User's Weight Exercises:
-- `/api/users/<int:userId>/weight-exercises`
-  - Returns all weight exercises logged by a given user.
+#### GET User's Cardio Log by ID:
+- `/api/users/cardio-logs/<int:cardioLogId>`
+  - Returns a cardio log logged by the current user.
 
-#### GET User's Foods:
-- `/api/users/<int:userId>/foods`
-  - Returns all foods logged by a given user.
+#### POST User's Cardio Log:
+- `/api/users/cardio-logs`
+  - Creates a cardio log for the current user.
 
-#### GET User's Goals:
-- `/api/users/<int:userId>/goals`
-  - Returns current goal by a given user.
+#### PUT User's Cardio Log by ID:
+- `/api/users/cardio-logs/<int:cardioLogId>`
+  - Updates a cardio log logged by the current user.
 
-## Goals
-#### GET All Goals
-- `/api/goals`
-  - Returns a list of all goals.
+#### DELETE User's Cardio Log by ID:
+- `/api/users/cardio-logs`
+  - Deletes a cardio log logged by the current user.
 
-#### GET Specific Goal:
-- `/api/goals/<int:goalId>`
-  - Returns information about a specific user.
+#### GET User's Weight Logs:
+- /api/users/weight-logs/<string:date>
+Returns all weight logs logged by the current user on a given date.
 
-#### PUT Update Goals:
-- `/api/goals/<int:goalId>`
-  - Updates and returns the details of the given goal.
+#### GET User's Weight Log by ID:
+- /api/users/weight-logs/<int:weightLogId>
+  - Returns a weight log logged by the current user.
 
-#### DELETE Delete Goals:
-- `/api/goals/<int:goalId>`
-  - Deletes the goal by the given goalId.
+#### POST User's Weight Log:
+- /api/users/weight-logs
+  - Creates a weight log for the current user.
+
+#### PUT User's Weight Log by ID:
+- /api/users/weight-logs/<int:weightLogId>
+  - Updates a weight log logged by the current user.
+
+#### DELETE User's Weight Log by ID:
+- /api/users/weight-logs/<int:weightLogId>
+  - Deletes a weight log logged by the current user.
+
+#### GET User's Food Logs:
+- /api/users/food-logs/<string:date>
+  - Returns all food logs logged by the current user on a given date.
+#### GET User's Food Log by ID:
+- /api/users/food-logs/<int:foodLogId>
+  - Returns a food log logged by the current user.
+#### POST User's Food Log:
+- /api/users/food-logs
+  - Creates a food log for the current user.
+#### PUT User's Food Log by ID:
+- /api/users/food-logs/<int:foodLogId>
+  - Updates a food log logged by the current user.
+#### DELETE User's Food Log by ID:
+- /api/users/food-logs/<int:foodLogId>
+  - Deletes a food log logged by the current user.
+
+#### GET User's Goals
+- `/api/goal`
+  - Returns the current users goal.
+
+#### POST User's Goals
+- `/api/goal`
+  - Creates the current users a goal.
+
+#### PUT User's Goals
+- `/api/goal`
+  - Updates the current users goal.
 
 
-## Daily Summary 
-#### GET All Daily Summaries
-- `/api/daily-summaries`
-  - Returns a list of all daily summaries.
-
-#### GET Specific Daily Summary:
-- `/api/daily-summaries/<int:dailySummaryId>`
-  - Returns information about a specific user.
-
-#### PUT Update Daily Summary:
-- `/api/daily-summaries/<int:dailySummaryId>`
-  - Updates and returns the details of the given daily summary.
-
-#### DELETE Delete Daily Summary:
-- `/api/daily-summaries/<int:dailySummaryId>`
-  - Deletes the daily summary by the given dailySummaryId.
-
-
-# Future Implementation 
 ## Cardio Exercises
 #### GET All Cardio Exercises:
 - `/api/cardio-exercises`
@@ -68,6 +84,31 @@
 #### GET Specific Cardio Exercise:
 - `/api/cardio-exercises/<int:cardioExerciseId>`
   - Returns information about a specific cardio exercise.
+
+## Weight Exercises
+#### GET All Weight Exercises:
+- `/api/weight-exercises`
+  - Returns a list of all weight exercises.
+
+#### GET Specific Weight Exercise:
+- `/api/weight-exercises/<int:weightExerciseId>`
+  - Returns information about a specific weight exercise.
+
+
+## Foods
+
+#### GET All Foods:
+- `/api/foods`
+  - Returns a list of all foods.
+
+#### GET Specific Food:
+- `/api/foods/<int:foodId>`
+  - Returns information about a specific food.
+
+# Future Implementation 
+#### GET Search Cardio Exercises:
+ - `/api/cardio-exercises?search=<query>`
+  - Searches for cardio exercises based on the provided query parameter.
 
 #### PUT Update Cardio Exercise:
 - `/api/cardio-exercises/<int:cardioExerciseId>`
@@ -80,19 +121,6 @@
 #### POST Create New Cardio Exercise:
 - `/api/cardio-exercises/new`
   - Creates and returns a new cardio exercise.
-
-#### GET Search Cardio Exercises:
- - `/api/cardio-exercises?search=<query>`
-  - Searches for cardio exercises based on the provided query parameter.
-
-## Weight Exercises
-#### GET All Weight Exercises:
-- `/api/weight-exercises`
-  - Returns a list of all weight exercises.
-
-#### GET Specific Weight Exercise:
-- `/api/weight-exercises/<int:weightExerciseId>`
-  - Returns information about a specific weight exercise.
 
 #### PUT Update Weight Exercise:
 - `/api/weight-exercises/<int:weightExerciseId>`
@@ -109,16 +137,6 @@
 #### GET Search Weight Exercises:
  - `/api/weight-exercises?search=<query>`
   - Searches for weight exercises based on the provided query parameter.
-
-## Foods
-
-#### GET All Foods:
-- `/api/foods`
-  - Returns a list of all foods.
-
-#### GET Specific Food:
-- `/api/foods/<int:foodId>`
-  - Returns information about a specific food.
 
 #### PUT Update Food:
 - `/api/foods/<int:foodId>`
