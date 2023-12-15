@@ -50,15 +50,19 @@ Returns all weight logs logged by the current user on a given date.
 #### GET User's Food Logs:
 - /api/users/food-logs/<string:date>
   - Returns all food logs logged by the current user on a given date.
+
 #### GET User's Food Log by ID:
 - /api/users/food-logs/<int:foodLogId>
   - Returns a food log logged by the current user.
+
 #### POST User's Food Log:
 - /api/users/food-logs
   - Creates a food log for the current user.
+
 #### PUT User's Food Log by ID:
 - /api/users/food-logs/<int:foodLogId>
   - Updates a food log logged by the current user.
+
 #### DELETE User's Food Log by ID:
 - /api/users/food-logs/<int:foodLogId>
   - Deletes a food log logged by the current user.
@@ -96,7 +100,6 @@ Returns all weight logs logged by the current user on a given date.
 
 
 ## Foods
-
 #### GET All Foods:
 - `/api/foods`
   - Returns a list of all foods.
